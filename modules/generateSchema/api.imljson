@@ -6,6 +6,7 @@
     "model": "{{ifempty(parameters.model, 'auto')}}",
     "sample_record_id": "{{ifempty(parameters.sampleRecordId, null)}}",
     "generate_semantic_ids": "{{ifempty(parameters.generateSemanticIds, false)}}",
+    "keep_structure": "{{ifempty(parameters.keepStructure, null)}}",
     "sample_commonality_threshold": "{{ifempty(parameters.commonalityThreshold, 0.5)}}",
     "language": "{{parameters.language}}",
     "timeout_seconds": "{{ifempty(parameters.timeoutSeconds, 300)}}"

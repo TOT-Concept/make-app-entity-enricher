@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added — PDF page count and plan page limits
+
+*Upload Attachment* returns `page_count` for a PDF. Each plan now limits the PDF pages of one run, all its attached PDFs added up (one limit for schema generation, one for enrichment): a run over the limit fails with HTTP 402 `pdf_page_limit_exceeded`, surfaced as `OutOfMoneyError` like the other plan limits.
+
+### Changed — Generate Schema builds a business model by default (breaking)
+
+*Generate Schema* now reads the samples for the business they describe — entities, the facts of each, their links — and returns a schema that follows that model, whatever the layout of the samples. The new **Keep the structure of the samples** field restores the previous behaviour (a schema that mirrors the samples field for field); left empty, it is Yes when a sample record ID is given and No otherwise. Set it to Yes in existing scenarios that rely on the generated schema having the shape of their samples. The output gains `structure` (`business_model` or `kept`) and `coverage` (what the samples hold and the schema does not).
+
 ### Changed — Get Record returns each call's account, not its texts
 
 The `prompts` of *Get Record* no longer carry `user_prompt`, `system_prompt`, `raw_response` and `structured_output`: a record's texts are read one call at a time (`GET /api/records/{record_id}/prompts/{prompt_id}`), which keeps a sixteen-step schema generation's record from weighing hundreds of kilobytes. Each call keeps its expertise, metrics, outcome and error message.

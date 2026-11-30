@@ -7,5 +7,6 @@
   "mode": "binary",
   "extraction_kind": "binary",
   "requires_capability": "supports_pdf_input",
+  "page_count": 3,
   "extracted_chars": null
 }

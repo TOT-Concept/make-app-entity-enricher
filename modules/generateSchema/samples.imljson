@@ -16,11 +16,7 @@
     }
   },
   "suggestions": [
-    "Add a director field",
-    "Add a genres array",
-    "Add a runtime_minutes field",
-    "Add a production_companies array",
-    "Add an original_language field"
+    "Not in the schema: the film's box-office revenue"
   ],
   "sample_property_count": 3,
   "expertise_count": 1,

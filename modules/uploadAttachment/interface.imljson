@@ -7,5 +7,6 @@
   { "name": "mode", "type": "text", "label": "Mode (inline_text / binary)" },
   { "name": "extraction_kind", "type": "text", "label": "Extraction kind" },
   { "name": "requires_capability", "type": "text", "label": "Required model capability" },
+  { "name": "page_count", "type": "uinteger", "label": "PDF pages" },
   { "name": "extracted_chars", "type": "uinteger", "label": "Extracted characters" }
 ]

@@ -22,6 +22,12 @@
     "advanced": true
   },
   {
+    "name": "keepStructure",
+    "type": "boolean",
+    "label": "Keep the structure of the samples",
+    "help": "Yes: the schema mirrors the samples field for field. No: the samples are read for the business they describe (entities, the facts of each, their links) and the schema follows that model. Empty: Yes when a sample record ID is given, No otherwise."
+  },
+  {
     "name": "generateSemanticIds",
     "type": "boolean",
     "label": "Generate semantic IDs",
@@ -41,7 +47,7 @@
     "name": "language",
     "type": "text",
     "label": "Schema language (optional)",
-    "help": "Language the schema describes ITSELF in \u2014 type names, entity/property descriptions, expertise names and descriptions (e.g. 'fr'). Property names always come from the samples and are never translated. Leave empty to follow the language the sample's property names are written in.",
+    "help": "Language the schema describes ITSELF in — type names, entity/property descriptions, expertise names and descriptions (e.g. 'fr'). Property names always come from the samples and are never translated. Leave empty to follow the language the sample's property names are written in.",
     "advanced": true
   },
   {

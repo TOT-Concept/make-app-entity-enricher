@@ -17,8 +17,10 @@
   {
     "name": "suggestions",
     "type": "array",
-    "label": "Improvement suggestions",
-    "spec": { "type": "text" }
+    "label": "Advice on the schema (absent when there is none)",
+    "spec": {
+      "type": "text"
+    }
   },
   {
     "name": "sample_property_count",
@@ -64,6 +66,36 @@
     "name": "warnings",
     "type": "array",
     "label": "Warnings",
-    "spec": { "type": "text" }
+    "spec": {
+      "type": "text"
+    }
+  },
+  {
+    "name": "structure",
+    "type": "text",
+    "label": "Structure (business_model or kept)"
+  },
+  {
+    "name": "coverage",
+    "type": "collection",
+    "label": "What the samples hold and the schema does not (business model only)",
+    "spec": [
+      {
+        "name": "left_out",
+        "type": "array",
+        "label": "Content that is no business fact",
+        "spec": {
+          "type": "text"
+        }
+      },
+      {
+        "name": "unplaced",
+        "type": "array",
+        "label": "Business facts no entity could hold",
+        "spec": {
+          "type": "text"
+        }
+      }
+    ]
   }
 ]

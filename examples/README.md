@@ -13,7 +13,7 @@ can run as-is once you point it at your own schema and connection.
 | 06 | [06-database-sync-drain.json](06-database-sync-drain.json) | The delta feed → your own PostgreSQL or SQL Server, leased and acknowledged |
 
 Blueprints 05 → 06 are the Make version of the platform's end-to-end sync test
-(`scenario-tests/scenarios/001`): author a schema from generated samples, register a database on
+(`scenario-tests/scenarios/samples-platform`): author a schema from generated samples, register a database on
 it, enrich, and keep your own database converged. See [The full arc](#the-full-arc-05--06) below.
 
 ---
@@ -211,7 +211,7 @@ order, never filter them out.
 
 ## The full arc (05 → 06)
 
-The platform's end-to-end test (`scenario-tests/scenarios/001`) walks exactly this path with
+The platform's end-to-end test (`scenario-tests/scenarios/samples-platform`) walks exactly this path with
 chemical elements: three generated samples (Gold, Iron, Carbon) → a schema whose `isotopes` are an
 owned component → a registered database → enrichments in `en` + `fr` → a replica of 4 tables, 18
 indexes and 4 primary keys, converged over the delta feed. In Make:
