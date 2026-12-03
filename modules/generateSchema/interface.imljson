@@ -60,7 +60,12 @@
   {
     "name": "processing_time_ms",
     "type": "uinteger",
-    "label": "Processing time (ms)"
+    "label": "Processing time (ms, sum of the model calls)"
+  },
+  {
+    "name": "wall_clock_ms",
+    "type": "uinteger",
+    "label": "Elapsed time (ms)"
   },
   {
     "name": "warnings",
@@ -78,8 +83,38 @@
   {
     "name": "coverage",
     "type": "collection",
-    "label": "What the samples hold and the schema does not (business model only)",
+    "label": "What the samples hold and the schema does not, and the entities added (business model only)",
     "spec": [
+      {
+        "name": "excluded",
+        "type": "array",
+        "label": "Entities read in the samples and left out of the schema",
+        "spec": [
+          {
+            "name": "name",
+            "type": "text",
+            "label": "Entity"
+          },
+          {
+            "name": "definition",
+            "type": "text",
+            "label": "What the entity is"
+          },
+          {
+            "name": "sources",
+            "type": "array",
+            "label": "Sources it was read in",
+            "spec": {
+              "type": "text"
+            }
+          },
+          {
+            "name": "reason",
+            "type": "text",
+            "label": "Reason (unlinked: nothing links it to the root; cascade: only reached through an entity left out)"
+          }
+        ]
+      },
       {
         "name": "left_out",
         "type": "array",
@@ -89,12 +124,21 @@
         }
       },
       {
-        "name": "unplaced",
+        "name": "added",
         "type": "array",
-        "label": "Business facts no entity could hold",
-        "spec": {
-          "type": "text"
-        }
+        "label": "Entities added after the first reading of the entities",
+        "spec": [
+          {
+            "name": "name",
+            "type": "text",
+            "label": "Entity"
+          },
+          {
+            "name": "definition",
+            "type": "text",
+            "label": "What the entity is"
+          }
+        ]
       }
     ]
   }

@@ -15,9 +15,7 @@
       "film_analyst": { "name": "Film Analyst", "description": "Cinema knowledge" }
     }
   },
-  "suggestions": [
-    "Not in the schema: the film's box-office revenue"
-  ],
+  "suggestions": null,
   "sample_property_count": 3,
   "expertise_count": 1,
   "record_id": "93f87bba-a10c-4ff8-89cc-6f18330580f0",
