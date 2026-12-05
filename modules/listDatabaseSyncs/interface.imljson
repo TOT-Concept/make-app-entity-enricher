@@ -31,5 +31,6 @@
   { "name": "purge_entity_state", "type": "boolean", "label": "Purge entity state" },
   { "name": "purge_on_ack_delay_days", "type": "number", "label": "Delta purge delay (days)" },
   { "name": "purge_entity_state_delay_days", "type": "number", "label": "Entity state purge delay (days)" },
+  { "name": "state_mode", "type": "text", "label": "State mode (stored, or live: read from the database before each write)" },
   { "name": "created_at", "type": "date", "label": "Created at" }
 ]

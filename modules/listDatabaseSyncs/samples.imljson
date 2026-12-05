@@ -25,5 +25,6 @@
   "purge_entity_state": false,
   "purge_on_ack_delay_days": null,
   "purge_entity_state_delay_days": null,
+  "state_mode": "stored",
   "created_at": "2026-07-19T11:05:58Z"
 }
